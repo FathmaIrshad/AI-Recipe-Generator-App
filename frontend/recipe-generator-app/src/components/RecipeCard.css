@@ -1,0 +1,9 @@
+.recipe-unsaved{
+    background-color: rgba(255, 255, 255, 0.5);
+    color:#231F20;;
+
+}
+.recipe-saved{
+    background-color: #C85A32;
+    color:white;
+}

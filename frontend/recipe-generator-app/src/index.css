@@ -1,0 +1,117 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Lilita+One&family=Onest:wght@100..900&display=swap');
+@import "tailwindcss";
+@theme{
+  --font-sans:"Onest", system-ui,  sans-serif;
+}
+@layer base{
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+  html,body,#root{
+    width:100%;
+    max-width:100vw;
+    overflow-x: hidden;
+    margin:0;
+  }
+  body{
+    font-family: var(--font-sans);
+    background-color: #FAF6F0;
+    color:#231F20;
+    border-color: #ECE4D8;
+    font-weight:600;
+  }
+  
+}
+
+@layer components{
+  .primary-button{
+    background-color: #C85A32;
+    color:white;
+    padding:10px;
+
+  }
+  .card{
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    border-width:2px;
+    border-color:#E7E2DA;
+    border-style: solid;
+    height:fit-content;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  .card:hover{
+    box-shadow:  0 10px 20px rgba(35, 31, 32, 0.12);
+  }
+  .card:focus-within {
+    border-color: #C85A32;
+    box-shadow: 0 4px 12px rgba(200, 90, 50, 0.12), 0 0 0 3px rgba(200, 90, 50, 0.15);
+  }
+  .tag{
+    border-radius: 18px;
+    padding:10px;
+    border-width:0px;
+    margin:3px;
+    width:fit-content;
+  }
+  .green-tag{
+    background-color:#E6EFE8;
+    color:green;
+  }
+  .brown-tag{
+    background-color:#F6EAD7;
+    color:#8A5A2B;
+  }
+  .orange-tag{
+    background-color: #f9dccc;
+    color: #fe9001;
+  }
+  .title{
+    @apply text-2xl md:text-3xl lg:text-4xl font-bold flex justify-center p-4;
+  }
+  .subtitle{
+    @apply text-xl font-bold flex-wrap p-3;
+  }
+  .grey-text{
+    @apply text-lg text-[#78716C] flex items-center gap-2 p-4
+  }
+  #recipe-tabs{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:10px;
+  
+  }
+  #recipe-tabs{
+    li{
+      background-color: #FFFFFF;
+      color:#231F20;;
+      border-radius: 18px;
+      border-width:2px;
+      border-color:#E7E2DA;
+      border-style: solid;
+      padding:10px;
+      margin-bottom:10px;
+      transition: background-color 0.2s ease;
+      margin:3px;
+      white-space: nowrap;   
+    }
+    .active-tab{
+      background-color: #C85A32;
+      color:white;
+    }
+  }
+  .ingredient-tag{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    padding:5px;
+    border-radius:30px;
+    border-width:2px;
+    border-color:#C85A32;
+    background-color: #E7E2DA;
+    color: #C85A32;
+    font-size:13px;
+  }
+  
+}

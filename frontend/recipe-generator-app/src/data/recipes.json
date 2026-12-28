@@ -1,0 +1,151 @@
+[
+  {
+    "id": "rec_1",
+    "title": "Hyderabadi Chicken Dum Biryani",
+    "category": "Classics",
+    "isClassic": true,
+    "prepTimeMins": 45,
+    "caloriesPerServing": 560,
+    "baseServings": 2,
+    "diet": "High-Protein",
+    "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    "ingredients": [
+      { "name": "Chicken (bone-in pieces)", "amount": 350, "unit": "g" },
+      { "name": "Basmati Rice (soaked 20 mins)", "amount": 1.5, "unit": "cups" },
+      { "name": "Thick Yogurt (Curd)", "amount": 0.5, "unit": "cup" },
+      { "name": "Biryani Masala", "amount": 1.5, "unit": "tbsp" },
+      { "name": "Fried Onions (Birista)", "amount": 0.5, "unit": "cup" },
+      { "name": "Fresh Mint & Coriander", "amount": 0.25, "unit": "cup" }
+    ],
+    "steps": [
+      "Marinate chicken with yogurt, biryani masala, salt, and half the fried onions for 15 minutes.",
+      "Parboil soaked basmati rice in salted water until 70% cooked, then drain.",
+      "Layer marinated chicken in a heavy pot, top with rice, mint, and remaining fried onions.",
+      "Cover tightly with a lid and cook on low flame (dum) for 20 minutes until aromatic."
+    ]
+  },
+  {
+    "id": "rec_2",
+    "title": "15-Min Masala Egg Bhurji & Toast",
+    "category": "Quick Meals",
+    "isClassic": false,
+    "prepTimeMins": 15,
+    "caloriesPerServing": 360,
+    "baseServings": 1,
+    "diet": "High-Protein",
+    "image": "https://plus.unsplash.com/premium_photo-1700948867056-7926f331d2a9?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    "ingredients": [
+      { "name": "Eggs", "amount": 3, "unit": "large" },
+      { "name": "Onion (finely chopped)", "amount": 1, "unit": "small" },
+      { "name": "Tomato (finely chopped)", "amount": 1, "unit": "small" },
+      { "name": "Green Chili & Coriander", "amount": 1, "unit": "tbsp" },
+      { "name": "Turmeric & Garam Masala", "amount": 0.5, "unit": "tsp" },
+      { "name": "Butter or Oil", "amount": 1, "unit": "tbsp" }
+    ],
+    "steps": [
+      "Heat butter in a pan and sauté chopped onions and green chili for 3 minutes until soft.",
+      "Add chopped tomatoes, turmeric, and garam masala; cook for 3 minutes until mushy.",
+      "Pour in beaten eggs and stir gently on medium heat until soft, fluffy curds form.",
+      "Garnish with fresh coriander and serve hot with toasted bread or pav."
+    ]
+  },
+  {
+    "id": "rec_3",
+    "title": "Restaurant-Style Paneer Butter Masala",
+    "category": "Classics",
+    "isClassic": true,
+    "prepTimeMins": 30,
+    "caloriesPerServing": 480,
+    "baseServings": 2,
+    "diet": "Vegetarian",
+    "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    "ingredients": [
+      { "name": "Paneer Cubes", "amount": 250, "unit": "g" },
+      { "name": "Ripe Tomatoes (pureed)", "amount": 3, "unit": "medium" },
+      { "name": "Butter", "amount": 2, "unit": "tbsp" },
+      { "name": "Cashew Paste (or Fresh Cream)", "amount": 2, "unit": "tbsp" },
+      { "name": "Kashmiri Red Chili Powder", "amount": 1, "unit": "tsp" },
+      { "name": "Kasuri Methi (dried fenugreek)", "amount": 1, "unit": "tsp" }
+    ],
+    "steps": [
+      "Melt butter in a pan and sauté tomato puree with chili powder and salt for 8 minutes.",
+      "Stir in cashew paste or fresh cream and half a cup of water; simmer for 4 minutes.",
+      "Gently add paneer cubes and crushed kasuri methi, cooking on low heat for 3 minutes.",
+      "Serve hot with naan, roti, or jeera rice."
+    ]
+  },
+  {
+    "id": "rec_4",
+    "title": "20-Min Creamy Garlic Mushroom Pasta",
+    "category": "Quick Meals",
+    "isClassic": false,
+    "prepTimeMins": 20,
+    "caloriesPerServing": 430,
+    "baseServings": 1,
+    "diet": "Vegetarian",
+    "image": "https://images.unsplash.com/photo-1608219992759-8d74ed8d76eb?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    "ingredients": [
+      { "name": "Penne or Spaghetti Pasta", "amount": 100, "unit": "g" },
+      { "name": "Button Mushrooms (sliced)", "amount": 1, "unit": "cup" },
+      { "name": "Garlic Cloves (minced)", "amount": 3, "unit": "cloves" },
+      { "name": "Milk or Cooking Cream", "amount": 0.5, "unit": "cup" },
+      { "name": "Grated Cheese", "amount": 2, "unit": "tbsp" },
+      { "name": "Olive Oil or Butter", "amount": 1, "unit": "tbsp" }
+    ],
+    "steps": [
+      "Boil pasta in salted water for 10 minutes until tender, then drain.",
+      "Meanwhile, sauté sliced mushrooms and minced garlic in butter for 5 minutes until golden.",
+      "Pour in milk or cream and grated cheese, stirring until a smooth sauce forms.",
+      "Toss the cooked pasta into the pan with black pepper and serve warm."
+    ]
+  },
+  {
+    "id": "rec_5",
+    "title": "15-Min Vegetable Besan Chilla",
+    "category": "Quick Meals",
+    "isClassic": false,
+    "prepTimeMins": 15,
+    "caloriesPerServing": 290,
+    "baseServings": 1,
+    "diet": "Vegan",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6jEAbZvYKRiUj2X9wtwt_rO2w-20X3l35KWxXGh1ywA&s=10",
+    "ingredients": [
+      { "name": "Besan (Gram Flour)", "amount": 0.75, "unit": "cup" },
+      { "name": "Finely Chopped Onion & Tomato", "amount": 0.5, "unit": "cup" },
+      { "name": "Grated Carrot or Spinach", "amount": 0.25, "unit": "cup" },
+      { "name": "Turmeric & Cumin Seeds", "amount": 0.5, "unit": "tsp" },
+      { "name": "Water", "amount": 0.5, "unit": "cup" },
+      { "name": "Oil for Roasting", "amount": 1, "unit": "tsp" }
+    ],
+    "steps": [
+      "Whisk besan, turmeric, cumin, salt, and water into a smooth, pourable pancake batter.",
+      "Fold in the finely chopped onion, tomato, and grated vegetables.",
+      "Pour a ladleful onto a hot greased tawa, spread into a circle, and cook 2 minutes per side until golden.",
+      "Serve hot with green chutney or curd."
+    ]
+  },
+  {
+    "id": "rec_6",
+    "title": "18-Min Lemon Herb Garlic Chicken Skillet",
+    "category": "Quick Meals",
+    "isClassic": false,
+    "prepTimeMins": 18,
+    "caloriesPerServing": 390,
+    "baseServings": 1,
+    "diet": "High-Protein",
+    "image": "https://images.unsplash.com/photo-1615557960916-5f4791effe9d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    "ingredients": [
+      { "name": "Boneless Chicken Breast (sliced thin)", "amount": 180, "unit": "g" },
+      { "name": "Garlic Cloves (crushed)", "amount": 3, "unit": "cloves" },
+      { "name": "Fresh Lemon Juice", "amount": 1, "unit": "tbsp" },
+      { "name": "Mixed Dried Herbs (Oregano/Thyme)", "amount": 1, "unit": "tsp" },
+      { "name": "Olive Oil", "amount": 1, "unit": "tbsp" }
+    ],
+    "steps": [
+      "Season thin chicken strips with salt, black pepper, and dried herbs.",
+      "Sear chicken in hot olive oil for 4 minutes per side until golden and cooked through.",
+      "Add crushed garlic and lemon juice to the pan for the final 60 seconds to glaze the chicken.",
+      "Serve immediately with sautéed veggies or warm bread."
+    ]
+  }
+]
