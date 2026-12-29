@@ -44,7 +44,7 @@ const RecipeGenerator = () => {
         console.log("AI Response:", data);
         if (Array.isArray(data)) {        //checks whether data is actually a JavaScript array (list) and returns true or false
           setGenerateRecipes(data);
-          
+          setLoading(false);
           sessionStorage.setItem("ai_generated_recipes",JSON.stringify(data));
         }
     }catch(error){
