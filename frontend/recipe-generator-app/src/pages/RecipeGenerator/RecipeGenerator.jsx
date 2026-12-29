@@ -132,6 +132,11 @@ const RecipeGenerator = () => {
       </div>
       <div className="p-3">
         {isLoading && <Loading /> }
+        {errorMsg && (
+          <p className="text-red-600 text-sm bg-red-50 border border-red-200 rounded-xl p-3 my-2">
+            {errorMsg}
+          </p>
+        )}
         {generatedRecipes.length > 0 &&
           <>
             <p className="subtitle">AI Suggested Recipes For You</p>
