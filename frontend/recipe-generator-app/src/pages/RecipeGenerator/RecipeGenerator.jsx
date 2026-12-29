@@ -26,10 +26,10 @@ const RecipeGenerator = () => {
       setLoading(true);
      setErrorMsg("");
      setGenerateRecipes([]);
-     const API_URL="http://localhost:8000" || import.meta.env.VITE_APP_URL
+     const API_URL =  import.meta.env.VITE_APP_URL || "https://ai-recipe-generator-app-h6r9.onrender.com";
 
     try{
-      const response=await fetch(`${API_URL}/api/generate-recipes`,
+      const response=await fetch(`${API_URL}`,
         {
           method:"POST",
           headers:{"Content-type":"application/json"},
