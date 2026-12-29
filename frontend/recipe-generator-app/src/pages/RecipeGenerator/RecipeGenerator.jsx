@@ -16,13 +16,18 @@ const RecipeGenerator = () => {
   const [selectedIngredients, setSelectedIngredients] = useState([]);
   const [ingredient,setIngredient]=useState("")
   const [isLoading,setLoading]=useState(false)
+  const [errorMsg, setErrorMsg] = useState("");
   const [savedList,setSavedList]=useState(()=>{
       const stored=localStorage.getItem('saved_recipes')
       return stored?JSON.parse(stored):[]  
     });
-    const API_URL="http://localhost:8000" || import.meta.env.VITE_APP_URL
-  const handleGenerateRecipes=async()=>{
-    setLoading(true)
+  
+    const handleGenerateRecipes=async()=>{
+      setLoading(true);
+     setErrorMsg("");
+     setGenerateRecipes([]);
+     const API_URL="http://localhost:8000" || import.meta.env.VITE_APP_URL
+
     try{
       const response=await fetch(`${API_URL}/api/generate-recipes`,
         {
@@ -39,11 +44,14 @@ const RecipeGenerator = () => {
         console.log("AI Response:", data);
         if (Array.isArray(data)) {        //checks whether data is actually a JavaScript array (list) and returns true or false
           setGenerateRecipes(data);
-          setLoading(false);
+          
           sessionStorage.setItem("ai_generated_recipes",JSON.stringify(data));
         }
     }catch(error){
       console.error("Error fetching recipes: ",error);
+      setErrorMsg(`Error (${apiUrl}): ${error.message}`);
+    }finally {
+      setLoading(false); // Guarantees the spinner NEVER gets stuck forever
     }
   }
   const addIngredient=()=>{
