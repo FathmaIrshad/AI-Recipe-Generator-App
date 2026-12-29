@@ -49,7 +49,7 @@ const RecipeGenerator = () => {
         }
     }catch(error){
       console.error("Error fetching recipes: ",error);
-      setErrorMsg(`Error (${apiUrl}): ${error.message}`);
+      setErrorMsg(`Error (${API_URL}): ${error.message}`);
     }finally {
       setLoading(false); // Guarantees the spinner NEVER gets stuck forever
     }
