@@ -20,11 +20,11 @@ const RecipeGenerator = () => {
       const stored=localStorage.getItem('saved_recipes')
       return stored?JSON.parse(stored):[]  
     });
-    const API_URL="http://localhost:8000/api/generate-recipes" || import.meta.env.VITE_APP_URL
+    const API_URL="http://localhost:8000" || import.meta.env.VITE_APP_URL
   const handleGenerateRecipes=async()=>{
     setLoading(true)
     try{
-      const response=await fetch(API_URL,
+      const response=await fetch(`${API_URL}/api/generate-recipes`,
         {
           method:"POST",
           headers:{"Content-type":"application/json"},
