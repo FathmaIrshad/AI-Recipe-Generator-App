@@ -94,8 +94,8 @@ const RecipeGenerator = () => {
       <div className="card m-3 p-2 flex flex-col justify-center items-start">
         <p className="subtitle">What's in your fridge?</p>
         <div className="flex items-center">
-          <input value={ingredient} onChange={(e)=>{setIngredient(e.target.value)}} onKeyDown={onPressEnterIngredient} type="text" placeholder="Type an ingredient & press Enter..."  className="card mx-3 p-2"/>
-          <button onClick={onClickAddIngredients} type="button" className="grey-text orange-tag rounded-2xl m-0 p-3">Add</button>
+          <input value={ingredient} onChange={(e)=>{setIngredient(e.target.value)}} onKeyDown={onPressEnterIngredient} type="text" placeholder="Type an ingredient & press Enter..."  className="card mx-2 p-2"/>
+          <button onClick={onClickAddIngredients} type="button" className="grey-text orange-tag rounded-2xl m-0 px-4 py-3">Add</button>
         </div>
         <div className="flex flex-wrap gap-2 mt-3">
           {selectedIngredients.map((eachIngredient) => (
